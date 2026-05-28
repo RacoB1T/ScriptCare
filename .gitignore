@@ -1,0 +1,12 @@
+outputs/
+.claude/
+data_samples/
+data/__pycache__/
+*.py[cod]
+__pycache__/
+*.py[cod]
+data/
+results/
+memory_outputs/
+*.parquet
+modeling/memory_outputs/
