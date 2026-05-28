@@ -1,6 +1,6 @@
-# Multi-Agent Clinical Reasoning
+# ScriptCare
 
-Code for the multi-agent clinical reasoning pipeline.
+Code for the ScriptCare: Staged Reasoning with Illness Scripts for Longitudinal.
 
 ## Datasets
 
