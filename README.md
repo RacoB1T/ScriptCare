@@ -1,6 +1,7 @@
 # ScriptCare
 
 Code for the ScriptCare: Staged Reasoning with Illness Scripts for Longitudinal.
+![](https://github.com/RacoB1T/ScriptCare/blob/master/Scriptcare.png)
 
 ## Datasets
 
