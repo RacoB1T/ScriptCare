@@ -358,7 +358,7 @@ def greedy_cos_idf(
     return P, R, F
 
 
-def evaluate_F1_greedy(ref_text, hyp_text, max_length=512, use_idf=True):
+def evaluate_F1_greedy(ref_text, hyp_text, max_length=2048, use_idf=True):
     ref_encoding = tokenizer(
         ref_text,
         padding="longest",

@@ -136,7 +136,7 @@ def greedy_cos_idf(ref_embedding, ref_mask, ref_idf,
 
     return P, R, F
 
-def evaluate_F1(ref_text, hyp_text, max_length=512, use_idf=True):
+def evaluate_F1(ref_text, hyp_text, max_length=2048, use_idf=True):
     ref_encoding = tokenizer(ref_text, padding="longest", truncation=True, max_length=max_length, return_tensors="pt")
     hyp_encoding = tokenizer(hyp_text, padding="longest", truncation=True, max_length=max_length, return_tensors="pt")
     

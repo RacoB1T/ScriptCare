@@ -85,7 +85,7 @@ class MedEmbeddingModel:
                 batch_texts,
                 padding=True,
                 truncation=True,
-                max_length=512,
+                max_length=2048,
                 return_tensors="pt",
             )
             encoded = {k: v.to(self.device) for k, v in encoded.items()}
