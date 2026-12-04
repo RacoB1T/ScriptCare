@@ -23,16 +23,6 @@ export LOCAL_LLM_BASE_URL=<api-endpoint>
 export LOCAL_LLM_API_KEY=<your-key>    # optional
 ```
 
-## Data Extraction
-
-Place MIMIC-III CSV files under `data/MIMIC-III/`, then run:
-
-```bash
-./extract.sh --sample-size 2000
-```
-
-This filters the target cohort, builds DS/AP patient timelines, and splits each task: 1/10 into `data/memory/<task>/` (fact/event memory index source) and 9/10 into `data/<task>/input/` (inference).
-
 ## Run
 
 ```bash
